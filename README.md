@@ -66,15 +66,15 @@
 
 <div>
 
-**Hochgeschwindigkeits-Engine fuer 10-stufige GAR/FIAS-Adressstandardisierung, Validierung und Stapelverarbeitung auf Node.js-Basis.**
+**Hochgeschwindigkeits-Engine für 10-stufige GAR/FIAS-Adressstandardisierung, Validierung und Stapelverarbeitung auf Node.js-Basis.**
 
-- 10-stufige Adressstandardisierung nach GAR- und FIAS-Vorgaben gemaess Verordnung Nr. 1221.
+- 10-stufige Adressstandardisierung nach GAR- und FIAS-Vorgaben gemäß Verordnung Nr. 1221.
 - Schnelle Adresssuche mit Echtzeit-Autovervollstaendigung und Tippfehlerkorrektur.
-- Stapelverarbeitung grosser Adresslisten ueber Express, Multer und SheetJS (xlsx) inklusive Duplikaterkennung.
-- Unterstuetzung fuer EGRUL- und BIK-Verzeichnisabgleiche sowie strukturierte JSON- und CSV-Ausgabe.
-- Lokaler GAR-Datenbankimport per CLI-Skript und interaktive Web-Oberflaeche auf Node.js-Basis.
+- Stapelverarbeitung grosser Adresslisten über Express, Multer und SheetJS (xlsx) inklusive Duplikaterkennung.
+- Unterstützung für EGRUL- und BIK-Verzeichnisabgleiche sowie strukturierte JSON- und CSV-Ausgabe.
+- Lokaler GAR-Datenbankimport per CLI-Skript und interaktive Web-Oberfläche auf Node.js-Basis.
 
-Repository klonen, Abhaengigkeiten mit npm install installieren, GAR-Daten per npm run import-gar laden und mit npm start starten oder Setup.exe bzw. Portable.zip aus Releases nutzen.
+Repository klonen, Abhängigkeiten mit npm install installieren, GAR-Daten per npm run import-gar laden und mit npm start starten oder Setup.exe bzw. Portable.zip aus Releases nutzen.
 
 </div>
 
